@@ -376,18 +376,41 @@ export default function Projects() {
   return (
     <>
       <PageHeader title="Project Lab" subtitle="Build something real and get feedback from the AI reviewer." />
-      <div style={{ maxWidth: 552, width: '100%', marginBottom: '1.25rem', overflow: 'hidden' }}>
-        <iframe
-          frameBorder="0"
-          src="https://itch.io/embed-upload/21586963?color=333333"
-          allowFullScreen=""
-          width="500"
-          height="320"
+      <div style={{ width: '100%', maxWidth: 820, margin: '0 auto 1.25rem' }}>
+        <div
+          style={{
+            width: '100%',
+            height: 460,
+            maxHeight: '60vh',
+            borderRadius: 12,
+            overflow: 'hidden',
+            border: '1px solid rgba(96, 165, 250, 0.3)',
+            background: '#333333',
+          }}
         >
-          <a href="https://darkgryffin.itch.io/winglabs-ai-simulation">
-            Play WingLabs AI Simulation on itch.io
+          <iframe
+            src="https://itch.io/embed-upload/21586963?color=333333"
+            allowFullScreen
+            loading="lazy"
+            title="WingLabs AI Simulation"
+            style={{ width: '100%', height: '100%', border: 0, display: 'block' }}
+          >
+            <a href="https://darkgryffin.itch.io/winglabs-ai-simulation">
+              Play WingLabs AI Simulation on itch.io
+            </a>
+          </iframe>
+        </div>
+        <div style={{ display: 'flex', justifyContent: 'flex-end', marginTop: '.45rem' }}>
+          <a
+            href="https://darkgryffin.itch.io/winglabs-ai-simulation"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="muted small"
+            style={{ textDecoration: 'none' }}
+          >
+            Open simulation in new tab ↗
           </a>
-        </iframe>
+        </div>
       </div>
       <Async state={list}>{(all) => (
         <div className="stack" style={{ width: '100%', gap: '1.25rem' }}>
