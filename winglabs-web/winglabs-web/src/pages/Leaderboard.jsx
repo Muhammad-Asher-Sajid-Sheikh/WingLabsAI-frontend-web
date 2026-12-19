@@ -92,7 +92,8 @@ export default function Leaderboard() {
               <tbody>
                 {rows.map((r) => {
                   const isMe = !!r.is_me
-                  const medalColor = MEDAL_COLORS[r.rank]
+                  const hasTrophy = r.rank <= 3 && (r.total_points || 0) > 0
+                  const medalColor = hasTrophy ? MEDAL_COLORS[r.rank] : null
                   const initial = (r.full_name || '?').trim().charAt(0).toUpperCase()
                   const pct = Math.max(0, Math.min(100, Math.round(((r.total_points || 0) / maxPoints) * 100)))
 
@@ -121,7 +122,7 @@ export default function Leaderboard() {
                           color: medalColor || 'var(--muted)',
                         }}
                       >
-                        {r.rank <= 3 ? (
+                        {hasTrophy ? (
                           <span style={{ display: 'inline-flex', alignItems: 'center', justifyContent: 'center', color: medalColor }}>
                             <Icon name="trophy" size={18} />
                           </span>
