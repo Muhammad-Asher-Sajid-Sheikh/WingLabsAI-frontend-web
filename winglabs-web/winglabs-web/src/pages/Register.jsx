@@ -2,7 +2,6 @@ import { useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
 import { useAuth } from '../context/AuthContext'
 import { useDocumentTitle } from '../hooks'
-import GoogleSignInButton from '../components/GoogleSignInButton'
 import { HOME_PATH, LOGIN_PATH, PASSWORD_MAX_LENGTH, PASSWORD_MIN_LENGTH } from '../config'
 
 export default function Register() {
@@ -232,10 +231,6 @@ export default function Register() {
         <button className="btn btn-block" style={{ marginTop: '1.25rem' }} disabled={busy}>
           {busy ? 'Creating…' : 'Create account'}
         </button>
-
-        <div style={{ margin: '1rem 0' }}>
-          <GoogleSignInButton onError={setError} />
-        </div>
 
         <p className="muted small" style={{ marginTop: '1rem', textAlign: 'center' }}>
           Already registered? <Link to={LOGIN_PATH}>Log in</Link>
