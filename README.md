@@ -327,7 +327,7 @@ winglabs-web/
 | Name | Role |
 |---|---|
 | *Muhammad Asher Sajid Sheikh* | Team lead, AI features | Unity 3D simulation |
-| Maira Asghar| Backend (FastAPI + PostgreSQL), AI simulation features |
+| Maira Asghar| Backend (FastAPI + PostgreSQL) |
 | *Daniyal Akhtar* | Web frontend, Mobile app |
 
 ---
